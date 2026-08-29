@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "name": "bethel-cafe",
+  "cleanUrls": true,
+  "routes": [
+    { "src": "/(.*)", "dest": "/$1" }
+  ]
+}

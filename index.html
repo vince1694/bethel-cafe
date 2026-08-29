@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bethel Cafe — Fresh. Modern. Crafted.</title>
+  <meta name="description" content="Bethel Cafe — a fresh, modern coffee experience. Discover handcrafted brews, cozy spaces, and community warmth. Sign up for exclusive member perks." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo" id="nav-logo-link">
+        <svg class="logo-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+          <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+          <line x1="6" y1="1" x2="6" y2="4"></line>
+          <line x1="10" y1="1" x2="10" y2="4"></line>
+          <line x1="14" y1="1" x2="14" y2="4"></line>
+        </svg>
+        <span class="logo-text">Bethel<span class="logo-accent">Cafe</span></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" id="nav-home">Home</a></li>
+        <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+        <li><a href="#menu" class="nav-link" id="nav-menu">Menu</a></li>
+        <li><a href="#testimonials" class="nav-link" id="nav-testimonials">Reviews</a></li>
+        <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-ghost" id="nav-login-btn">Log In</a>
+        <a href="signup.html" class="btn btn-primary" id="nav-signup-btn">Sign Up</a>
+      </div>
+
+      <button class="hamburger" id="hamburger-btn" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <ul>
+        <li><a href="#home" class="mobile-nav-link" id="mob-home">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link" id="mob-about">About</a></li>
+        <li><a href="#menu" class="mobile-nav-link" id="mob-menu">Menu</a></li>
+        <li><a href="#testimonials" class="mobile-nav-link" id="mob-testimonials">Reviews</a></li>
+        <li><a href="#contact" class="mobile-nav-link" id="mob-contact">Contact</a></li>
+      </ul>
+      <div class="mobile-actions">
+        <a href="login.html" class="btn btn-ghost w-full" id="mob-login-btn">Log In</a>
+        <a href="signup.html" class="btn btn-primary w-full" id="mob-signup-btn">Sign Up</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <img src="assets/hero_coffee.jpg" alt="Bethel Cafe signature coffee" class="hero-img" />
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Now Serving in Season
+        </div>
+        <h1 class="hero-title">
+          Where Every Sip<br />
+          <span class="text-gradient">Tells a Story</span>
+        </h1>
+        <p class="hero-subtitle">
+          Handcrafted brews. Fresh ingredients. A space to breathe, connect, and belong. Welcome to Bethel Cafe — your daily ritual, elevated.
+        </p>
+        <div class="hero-cta">
+          <a href="signup.html" class="btn btn-primary btn-lg" id="hero-signup-btn">Join Our Community</a>
+          <a href="#menu" class="btn btn-outline btn-lg" id="hero-menu-btn">Explore Menu</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">500+</span>
+            <span class="stat-label">Happy Members</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">30+</span>
+            <span class="stat-label">Craft Beverages</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">4.9 / 5</span>
+            <span class="stat-label">Average Rating</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator" id="scroll-indicator">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-card card-main">
+            <div class="about-card-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 0 1 10 10c0 5.5-4.5 10-10 10S2 17.5 2 12A10 10 0 0 1 12 2z"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3>Farm Fresh</h3>
+            <p>Sourced from sustainable farms, every ingredient is handpicked for quality.</p>
+          </div>
+          <div class="about-card card-secondary">
+            <div class="about-card-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><path d="M8.21 13.89L7 23l5-3 5 3-1.21-9.12"/></svg>
+            </div>
+            <h3>Award Winning</h3>
+            <p>Recognized for excellence in specialty coffee by local café awards 2024.</p>
+          </div>
+          <div class="floating-badge">Est. 2019</div>
+        </div>
+
+        <div class="about-text">
+          <div class="section-label">Our Story</div>
+          <h2 class="section-title">More Than Coffee —<br /><em>It's a Feeling.</em></h2>
+          <p class="section-desc">
+            Bethel Cafe was born from a passion for bringing people together over a perfect cup. We believe coffee should be an experience — slow, intentional, and beautifully crafted.
+          </p>
+          <p class="section-desc">
+            From our signature lattes to seasonal cold brews, every drink is a labor of love by our expert baristas who treat their craft as art.
+          </p>
+          <div class="about-features">
+            <div class="feature-item" id="feature-organic">
+              <div class="feature-icon">✓</div>
+              <div>
+                <strong>100% Organic Beans</strong>
+                <span>Ethically sourced, single origin</span>
+              </div>
+            </div>
+            <div class="feature-item" id="feature-baristas">
+              <div class="feature-icon">✓</div>
+              <div>
+                <strong>Expert Baristas</strong>
+                <span>Trained in the art of specialty coffee</span>
+              </div>
+            </div>
+            <div class="feature-item" id="feature-spaces">
+              <div class="feature-icon">✓</div>
+              <div>
+                <strong>Cozy Spaces</strong>
+                <span>Work, meet, or unwind in comfort</span>
+              </div>
+            </div>
+          </div>
+          <a href="signup.html" class="btn btn-primary" id="about-cta-btn">Become a Member</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU HIGHLIGHTS ===== -->
+  <section class="section menu-section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Our Menu</div>
+        <h2 class="section-title">Crafted With <span class="text-gradient">Intention</span></h2>
+        <p class="section-desc">Every item on our menu is thoughtfully prepared. From the first pour to the final garnish.</p>
+      </div>
+
+      <div class="menu-tabs" id="menu-tabs">
+        <button class="tab-btn active" data-tab="hot" id="tab-hot">Hot Drinks</button>
+        <button class="tab-btn" data-tab="cold" id="tab-cold">Cold Drinks</button>
+        <button class="tab-btn" data-tab="food" id="tab-food">Bites</button>
+      </div>
+
+      <div class="menu-grid" id="menu-grid">
+        <!-- Hot Drinks -->
+        <div class="menu-item" data-category="hot" id="menu-latte">
+          <div class="menu-img-wrap">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/></svg>
+          </div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3>Signature Latte</h3>
+              <span class="menu-price">$5.50</span>
+            </div>
+            <p>Smooth espresso, steamed oat milk, hint of vanilla</p>
+            <span class="menu-tag">Bestseller</span>
+          </div>
+        </div>
+        <div class="menu-item" data-category="hot" id="menu-matcha">
+          <div class="menu-img-wrap">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg>
+          </div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3>Matcha Zen</h3>
+              <span class="menu-price">$5.00</span>
+            </div>
+            <p>Premium ceremonial matcha, steamed almond milk</p>
+            <span class="menu-tag">New</span>
+          </div>
+        </div>
+        <div class="menu-item" data-category="hot" id="menu-cappuccino">
+          <div class="menu-img-wrap">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 8h1a3 3 0 0 1 0 6h-1"/><path d="M3 8h14v7a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V8z"/></svg>
+          </div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3>Classic Cappuccino</h3>
+              <span class="menu-price">$4.50</span>
+            </div>
+            <p>Double espresso, velvety foam, dusted cinnamon</p>
+          </div>
+        </div>
+
+        <!-- Cold Drinks -->
+        <div class="menu-item hidden" data-category="cold" id="menu-coldbrew">
+          <div class="menu-img-wrap">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 2h14v16a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V2z"/><line x1="12" y1="6" x2="12" y2="14"/></svg>
+          </div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3>Cold Brew Reserve</h3>
+              <span class="menu-price">$6.00</span>
+            </div>
+            <p>Steeped 24 hours, smooth and naturally sweet</p>
+            <span class="menu-tag">Fan Fave</span>
+          </div>
+        </div>
+        <div class="menu-item hidden" data-category="cold" id="menu-iced-latte">
+          <div class="menu-img-wrap">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 2h10l1 18a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L7 2z"/><line x1="12" y1="2" x2="12" y2="9"/></svg>
+          </div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3>Iced Vanilla Latte</h3>
+              <span class="menu-price">$5.50</span>
+            </div>
+            <p>Chilled espresso, real vanilla, house-made syrup</p>
+            <span class="menu-tag">Bestseller</span>
+          </div>
+        </div>
+        <div class="menu-item hidden" data-category="cold" id="menu-smoothie">
+          <div class="menu-img-wrap">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+          </div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3>Green Refresher</h3>
+              <span class="menu-price">$5.00</span>
+            </div>
+            <p>Cucumber, mint, lemon, sparkling water</p>
+            <span class="menu-tag">Healthy</span>
+          </div>
+        </div>
+
+        <!-- Food -->
+        <div class="menu-item hidden" data-category="food" id="menu-avocado">
+          <div class="menu-img-wrap">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a9 9 0 0 1 9 9c0 5-4 11-9 11S3 16 3 11a9 9 0 0 1 9-9z"/><circle cx="12" cy="13" r="3"/></svg>
+          </div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3>Avocado Toast</h3>
+              <span class="menu-price">$8.50</span>
+            </div>
+            <p>Sourdough, smashed avocado, cherry tomatoes, microgreens</p>
+            <span class="menu-tag">Healthy</span>
+          </div>
+        </div>
+        <div class="menu-item hidden" data-category="food" id="menu-croissant">
+          <div class="menu-img-wrap">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a9 9 0 0 0-9 9c0 3.5 2 6.5 5 8l4-5 4 5c3-1.5 5-4.5 5-8a9 9 0 0 0-9-9z"/></svg>
+          </div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3>Butter Croissant</h3>
+              <span class="menu-price">$3.50</span>
+            </div>
+            <p>Freshly baked daily, flaky and golden</p>
+            <span class="menu-tag">Fresh Daily</span>
+          </div>
+        </div>
+        <div class="menu-item hidden" data-category="food" id="menu-acai">
+          <div class="menu-img-wrap">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
+          </div>
+          <div class="menu-info">
+            <div class="menu-header">
+              <h3>Acai Bowl</h3>
+              <span class="menu-price">$9.00</span>
+            </div>
+            <p>Blended açaí, granola, fresh berries, honey drizzle</p>
+            <span class="menu-tag">Vegan</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Customer Love</div>
+        <h2 class="section-title">What Our <span class="text-gradient">Community</span> Says</h2>
+      </div>
+      <div class="testimonial-grid">
+        <div class="testimonial-card" id="review-1">
+          <div class="rating-stars">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p>"Bethel Cafe has become my second home. The matcha latte is absolutely divine, and the ambiance is unmatched."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">S</div>
+            <div>
+              <strong>Sarah M.</strong>
+              <span>Loyal Member since 2023</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card featured" id="review-2">
+          <div class="rating-stars">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p>"I've tried cafes all over the city. Nothing compares to Bethel's signature cold brew. It's smooth, rich, and absolutely perfect."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">J</div>
+            <div>
+              <strong>James K.</strong>
+              <span>Coffee Enthusiast</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" id="review-3">
+          <div class="rating-stars">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p>"The team here is so warm and welcoming. You feel like family the moment you walk in. Truly a special place."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">A</div>
+            <div>
+              <strong>Amara O.</strong>
+              <span>Regular Customer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section class="cta-banner" id="contact">
+    <div class="cta-content">
+      <h2>Ready to Experience Bethel?</h2>
+      <p>Join our membership and unlock exclusive discounts, early access to new drinks, and special events.</p>
+      <div class="cta-buttons">
+        <a href="signup.html" class="btn btn-white" id="cta-signup-btn">Create Free Account</a>
+        <a href="login.html" class="btn btn-outline-white" id="cta-login-btn">I Already Have an Account</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" id="footer-logo">
+            <svg class="logo-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+              <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+            </svg>
+            <span class="logo-text">Bethel<span class="logo-accent">Cafe</span></span>
+          </a>
+          <p>Where every sip tells a story. Join our community of coffee lovers.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" id="social-instagram" aria-label="Instagram">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="social-link" id="social-twitter" aria-label="Twitter">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+            </a>
+            <a href="#" class="social-link" id="social-facebook" aria-label="Facebook">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#about" id="footer-about">About Us</a></li>
+            <li><a href="#menu" id="footer-menu">Our Menu</a></li>
+            <li><a href="#testimonials" id="footer-reviews">Reviews</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Account</h4>
+          <ul>
+            <li><a href="signup.html" id="footer-signup">Sign Up</a></li>
+            <li><a href="login.html" id="footer-login">Log In</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Visit Us</h4>
+          <ul class="contact-list">
+            <li><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> 123 Bethel Street</li>
+            <li><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> (555) 123-4567</li>
+            <li><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> hello@bethelcafe.com</li>
+            <li><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Mon–Sun: 7am – 9pm</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Bethel Cafe. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
